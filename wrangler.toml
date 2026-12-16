@@ -1,0 +1,17 @@
+name = "medirdv-api"
+main = "backend/src/index.js"
+compatibility_date = "2026-12-16"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "medirdv"
+database_id = "00000000-0000-0000-0000-000000000000" # Replace with your actual D1 ID before deployment.
+migrations_dir = "database/migrations"
+
+# Local Wrangler emulates R2. Create this bucket in Cloudflare before production deploy.
+[[r2_buckets]]
+binding = "UPLOADS"
+bucket_name = "medirdv-private"
+
+[vars]
+APP_ENV = "production"
